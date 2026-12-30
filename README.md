@@ -7,9 +7,11 @@ The ideas behind the challenge are:</br>
 * Execute OS command through LFI vulnerability.
 
 # Quick Start Using Docker
+**Warning:** this app is intentionally vulnerable. It is for local training only and must not be exposed to a network.
+
 **Using docker hub (Quickest):**
 1. To access the challenges, you need <a href="https://docs.docker.com/install">docker</a> installed.</br>
-2. Run this command to pull and run the image from docker hub:</br>`sudo docker run -d -p 9005:80 moeinfatehi/lfi-to-rce-scenario`
+2. Run this command to pull and run the image from docker hub:</br>`sudo docker run -d -p 127.0.0.1:9005:80 moeinfatehi/lfi-to-rce-scenario`
 3. Access the challenges with this URL: <a href="http://localhost:9005">http://localhost:9005</a></br></br>
 
 Help:
